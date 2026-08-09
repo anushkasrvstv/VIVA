@@ -1,0 +1,345 @@
+{
+  "curriculum": [
+    {
+      "day": 1,
+      "title": "API Foundations",
+      "learningObjectives": [
+        "Understand REST fundamentals",
+        "Design resource-oriented endpoints",
+        "Handle errors and idempotency"
+      ],
+      "tools": ["FastAPI", "curl", "Postman"],
+      "mission": "Build a REST API for a comments resource supporting idempotent updates and consistent error codes."
+    },
+    {
+      "day": 2,
+      "title": "Prompt Design Fundamentals",
+      "learningObjectives": [
+        "Craft clear system and user prompts",
+        "Use constraints and examples",
+        "Evaluate prompt variants"
+      ],
+      "tools": ["OpenAI SDK", "Jupyter"],
+      "mission": "Design a system prompt for a support assistant and compare 3 variants."
+    },
+    {
+      "day": 3,
+      "title": "Chain-of-Thought & Structured Reasoning",
+      "learningObjectives": [
+        "Explain chain-of-thought prompting",
+        "Structure multi-step reasoning",
+        "Detect and prevent reasoning errors"
+      ],
+      "tools": ["OpenAI SDK", "JSON schema"],
+      "mission": "Build a JSON-schema-grounded reasoning pipeline that validates nested structures and prevents circular dependency issues."
+    },
+    {
+      "day": 4,
+      "title": "Evaluation Design",
+      "learningObjectives": [
+        "Choose between exact-match and model-graded evals",
+        "Build eval suites",
+        "Avoid dataset overlap"
+      ],
+      "tools": ["pytest", "OpenAI SDK"],
+      "mission": "Create an eval suite comparing exact-match vs model-graded metrics on 20 test inputs."
+    },
+    {
+      "day": 5,
+      "title": "RAG Architecture Basics",
+      "learningObjectives": [
+        "Explain retrieve-then-generate",
+        "Map pipeline components",
+        "Identify failure points"
+      ],
+      "tools": ["LangChain", "FAISS"],
+      "mission": "Document and diagram a baseline RAG pipeline with clear tradeoffs."
+    },
+    {
+      "day": 6,
+      "title": "Embeddings & Vector Search",
+      "learningObjectives": [
+        "Explain embeddings and cosine similarity",
+        "Build a vector index",
+        "Visualize embeddings"
+      ],
+      "tools": ["OpenAI embeddings", "FAISS", "sklearn"],
+      "mission": "Index 200 documents and retrieve neighbors with a clean PCA visualization."
+    },
+    {
+      "day": 7,
+      "title": "Semantic Search & Retrieval",
+      "learningObjectives": [
+        "Compare exact vs semantic search",
+        "Understand HNSW and IVF indexes",
+        "Benchmark latency"
+      ],
+      "tools": ["FAISS", "Qdrant"],
+      "mission": "Benchmark semantic search latency and explain the index choice."
+    },
+    {
+      "day": 8,
+      "title": "Chunking Strategies",
+      "learningObjectives": [
+        "Compare chunking strategies",
+        "Explain semantic chunking",
+        "Measure retrieval quality"
+      ],
+      "tools": ["LangChain text splitters"],
+      "mission": "Benchmark fixed-size, overlap, and semantic chunking; justify the winner."
+    },
+    {
+      "day": 9,
+      "title": "Metadata Filtering & Hybrid Search",
+      "learningObjectives": [
+        "Explain metadata filtering",
+        "Combine keyword and vector search",
+        "Reconcile conflicting results"
+      ],
+      "tools": ["Qdrant", "BM25"],
+      "mission": "Implement hybrid search with metadata filters across 3 datasets."
+    },
+    {
+      "day": 10,
+      "title": "Search Service Engineering",
+      "learningObjectives": [
+        "Design search APIs",
+        "Meet latency budgets",
+        "Add caching"
+      ],
+      "tools": ["FastAPI", "Redis"],
+      "mission": "Ship a search service meeting a 200ms p95 latency budget."
+    },
+    {
+      "day": 11,
+      "title": "Retrieval-Augmented Generation",
+      "learningObjectives": [
+        "Trace retrieve-then-generate",
+        "Ground answers in retrieved context",
+        "Handle missing context"
+      ],
+      "tools": ["LangChain", "OpenAI SDK"],
+      "mission": "Build a RAG flow that returns only grounded answers."
+    },
+    {
+      "day": 12,
+      "title": "Reranking & Precision",
+      "learningObjectives": [
+        "Explain cross-encoder reranking",
+        "Measure precision@5",
+        "Improve recall"
+      ],
+      "tools": ["Cohere rerank", "pandas"],
+      "mission": "Add a reranker and measure the precision@5 improvement correctly."
+    },
+    {
+      "day": 13,
+      "title": "RAG Evaluation & Faithfulness",
+      "learningObjectives": [
+        "Define faithfulness",
+        "Measure hallucination",
+        "Diagnose metric failures"
+      ],
+      "tools": ["RAGAS", "pytest"],
+      "mission": "Build a faithfulness checker and identify the pipeline's worst-performing metric."
+    },
+    {
+      "day": 14,
+      "title": "Routing & Multi-Query Planning",
+      "learningObjectives": [
+        "Explain query routing",
+        "Plan multi-query expansion",
+        "Handle conflicting sources"
+      ],
+      "tools": ["LangChain routers"],
+      "mission": "Build a router that handles conflicting sources gracefully."
+    },
+    {
+      "day": 15,
+      "title": "Building a RAG Assistant",
+      "learningObjectives": [
+        "Ship a RAG assistant",
+        "Add citations",
+        "Write an eval report"
+      ],
+      "tools": ["FastAPI", "LangChain"],
+      "mission": "Ship a citation-backed RAG assistant with an eval report."
+    },
+    {
+      "day": 16,
+      "title": "ReAct Reasoning Loops",
+      "learningObjectives": [
+        "Explain the ReAct loop",
+        "Implement thought-action-observation",
+        "Comment the reasoning flow"
+      ],
+      "tools": ["LangChain ReAct"],
+      "mission": "Implement a ReAct loop with clear code comments."
+    },
+    {
+      "day": 17,
+      "title": "Tool Calling & Schemas",
+      "learningObjectives": [
+        "Define tool schemas",
+        "Stress-test misuse",
+        "Handle malformed calls"
+      ],
+      "tools": ["OpenAI function calling"],
+      "mission": "Define 3 tool schemas and stress-test misuse across all 3."
+    },
+    {
+      "day": 18,
+      "title": "Multi-Agent Orchestration",
+      "learningObjectives": [
+        "Explain supervisor/worker pattern",
+        "Merge agent outputs",
+        "Handle conflicting outputs"
+      ],
+      "tools": ["LangGraph", "LangChain"],
+      "mission": "Build a supervisor/worker pipeline with robust merge logic."
+    },
+    {
+      "day": 19,
+      "title": "Agent Memory & State Management",
+      "learningObjectives": [
+        "Compare memory types",
+        "Persist agent state",
+        "Resume after interruption"
+      ],
+      "tools": ["LangGraph checkpoints", "Redis"],
+      "mission": "Persist agent state and resume correctly after an interruption."
+    },
+    {
+      "day": 20,
+      "title": "Agent Guardrails & Safety",
+      "learningObjectives": [
+        "Design guardrails",
+        "Add approval checkpoints",
+        "Protect destructive actions"
+      ],
+      "tools": ["LangGraph", "pydantic"],
+      "mission": "Add guardrails with human-approval checkpoints before destructive calls."
+    },
+    {
+      "day": 21,
+      "title": "Research Agent Capstone",
+      "learningObjectives": [
+        "Build a multi-step research agent",
+        "Add checkpoints",
+        "Present results"
+      ],
+      "tools": ["LangGraph", "Tavily"],
+      "mission": "Ship a 5-step research agent with a working checkpoint."
+    },
+    {
+      "day": 22,
+      "title": "MCP Servers & Clients",
+      "learningObjectives": [
+        "Explain the MCP protocol",
+        "Stand up a server",
+        "Connect a client"
+      ],
+      "tools": ["MCP SDK"],
+      "mission": "Stand up an MCP server and client with a clean protocol explanation."
+    },
+    {
+      "day": 23,
+      "title": "MCP Resources & Tools",
+      "learningObjectives": [
+        "Distinguish resources from tools",
+        "Expose both",
+        "Document them"
+      ],
+      "tools": ["MCP SDK"],
+      "mission": "Build 3 tools and 1 resource; document the resource/tool distinction."
+    },
+    {
+      "day": 24,
+      "title": "Dynamic Tool Discovery",
+      "learningObjectives": [
+        "Explain runtime discovery",
+        "Connect multiple MCP servers",
+        "Cache tool lists"
+      ],
+      "tools": ["MCP SDK"],
+      "mission": "Enable dynamic tool discovery across 2 MCP servers."
+    },
+    {
+      "day": 25,
+      "title": "Capstone: MCP Assistant",
+      "learningObjectives": [
+        "Integrate discovered tools",
+        "Handle failures",
+        "Ship an assistant"
+      ],
+      "tools": ["MCP SDK", "FastAPI"],
+      "mission": "Ship an assistant that discovers tools at runtime."
+    },
+    {
+      "day": 26,
+      "title": "Deployment & Cold-Start Latency",
+      "learningObjectives": [
+        "Deploy a service",
+        "Measure cold start",
+        "Reduce startup latency"
+      ],
+      "tools": ["Render", "Docker"],
+      "mission": "Deploy and cut cold-start latency below 2 seconds."
+    },
+    {
+      "day": 27,
+      "title": "Cost Optimization",
+      "learningObjectives": [
+        "Analyze token costs",
+        "Add caching and batching",
+        "Measure quality tradeoffs"
+      ],
+      "tools": ["OpenAI SDK", "Redis"],
+      "mission": "Cut LLM cost 30% while keeping quality; document the tradeoffs."
+    },
+    {
+      "day": 28,
+      "title": "Production RAG Capstone",
+      "learningObjectives": [
+        "Ship a production RAG service",
+        "Document p95 latency",
+        "Meet the cost budget"
+      ],
+      "tools": ["FastAPI", "Qdrant", "Render"],
+      "mission": "Ship a production RAG service with documented p95 latency and cost budget."
+    },
+    {
+      "day": 29,
+      "title": "Observability & Tracing",
+      "learningObjectives": [
+        "Instrument traces",
+        "Build dashboards",
+        "Set alert thresholds"
+      ],
+      "tools": ["Langfuse", "Grafana"],
+      "mission": "Add full tracing and an alert dashboard."
+    },
+    {
+      "day": 30,
+      "title": "Red-Teaming & Adversarial Testing",
+      "learningObjectives": [
+        "Design adversarial suites",
+        "Test prompt injection",
+        "Prioritize fixes"
+      ],
+      "tools": ["pytest", "OpenAI SDK"],
+      "mission": "Red-team the assistant and defend at least 8 of 10 adversarial prompts."
+    },
+    {
+      "day": 31,
+      "title": "Final Capstone & Architecture",
+      "learningObjectives": [
+        "Integrate all modules",
+        "Present the architecture",
+        "Defend tradeoffs"
+      ],
+      "tools": ["All previous tools"],
+      "mission": "Integrate modules into a final system and present the architecture clearly."
+    }
+  ]
+}

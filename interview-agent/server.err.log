@@ -1,0 +1,5 @@
+INFO:     Started server process [4720]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+2026-08-09 18:55:23,508 INFO app.orchestrator start candidate=cand_0042 question=q_001 day=3 topic='Chain-of-Thought & Structured Reasoning' mode=mock

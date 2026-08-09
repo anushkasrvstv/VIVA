@@ -1,0 +1,128 @@
+{
+  "questions": [
+    {
+      "questionId": "q_001",
+      "text": "What is chain-of-thought prompting, and why does it help with multi-step reasoning in an LLM pipeline?",
+      "topic": "Chain-of-Thought & Structured Reasoning",
+      "day": 3,
+      "isFollowUp": false,
+      "difficulty": "recall"
+    },
+    {
+      "questionId": "q_002",
+      "text": "You mentioned keeping parse failures at zero across all 20 test inputs. If one of those inputs contained a circular reference, how would you detect and reject it in your JSON schema validator?",
+      "topic": "Chain-of-Thought & Structured Reasoning",
+      "day": 3,
+      "isFollowUp": true,
+      "difficulty": "applied"
+    },
+    {
+      "questionId": "q_003",
+      "text": "What are the main cost drivers in LLM API calls, and how does token count affect overall spend?",
+      "topic": "Cost Optimization",
+      "day": 27,
+      "isFollowUp": false,
+      "difficulty": "recall"
+    },
+    {
+      "questionId": "q_004",
+      "text": "You only hit 12% savings against your 30% cost target. If you had to close that gap, where would you look first and what would you measure to prove quality stayed neutral?",
+      "topic": "Cost Optimization",
+      "day": 27,
+      "isFollowUp": true,
+      "difficulty": "applied"
+    },
+    {
+      "questionId": "q_005",
+      "text": "Day 9 wasn't in your run — how would you approach combining keyword and vector search into a single hybrid index?",
+      "topic": "Metadata Filtering & Hybrid Search",
+      "day": 9,
+      "isFollowUp": false,
+      "difficulty": "recall"
+    },
+    {
+      "questionId": "q_006",
+      "text": "If hybrid search returned two conflicting results for the same query, how would you reconcile them in the final ranking step?",
+      "topic": "Metadata Filtering & Hybrid Search",
+      "day": 9,
+      "isFollowUp": true,
+      "difficulty": "applied"
+    },
+    {
+      "questionId": "q_007",
+      "text": "Day 19 wasn't in your run — how would you approach persisting agent state so a long-running agent can resume after an interruption?",
+      "topic": "Agent Memory & State Management",
+      "day": 19,
+      "isFollowUp": false,
+      "difficulty": "recall"
+    },
+    {
+      "questionId": "q_008",
+      "text": "If the agent's checkpoint restore left two tools in a stale state, how would you detect and recover from that on resume?",
+      "topic": "Agent Memory & State Management",
+      "day": 19,
+      "isFollowUp": true,
+      "difficulty": "applied"
+    }
+  ],
+  "evaluation": {
+    "answerQuality": "strong",
+    "shouldFollowUp": true,
+    "nextDifficulty": "applied",
+    "briefReason": "Mock evaluation: the response is coherent and addresses the question with clear technical reasoning.",
+    "evidenceQuote": "Candidate gave a coherent, technically specific answer (mock)."
+  },
+  "report": {
+    "overallSummary": "Priya demonstrated solid reasoning on chain-of-thought structuring and cost optimization, and gave thoughtful approaches to the skipped hybrid-search and agent-memory topics.",
+    "strengths": [
+      {
+        "topic": "Chain-of-Thought & Structured Reasoning",
+        "day": 3,
+        "evidence": "Zero parse failures across all 20 test inputs in her JSON-schema mission."
+      },
+      {
+        "topic": "Cost Optimization",
+        "day": 27,
+        "evidence": "Articulated concrete levers for closing the 12% vs 30% savings gap."
+      }
+    ],
+    "growthAreas": [
+      {
+        "topic": "Metadata Filtering & Hybrid Search",
+        "day": 9,
+        "evidence": "Skipped in the run; approached reconciliation conceptually.",
+        "suggestedNextStep": "Complete a hybrid search mission with BM25 + vector fusion."
+      },
+      {
+        "topic": "Agent Memory & State Management",
+        "day": 19,
+        "evidence": "Skipped in the run; reasoned about persistence conceptually.",
+        "suggestedNextStep": "Build a checkpoint-based resume flow in LangGraph."
+      }
+    ],
+    "coverageMap": [
+      {
+        "day": 3,
+        "topicsCovered": ["Chain-of-Thought & Structured Reasoning"],
+        "depthReached": "applied"
+      },
+      {
+        "day": 27,
+        "topicsCovered": ["Cost Optimization"],
+        "depthReached": "applied"
+      },
+      {
+        "day": 9,
+        "topicsCovered": ["Metadata Filtering & Hybrid Search"],
+        "depthReached": "applied"
+      },
+      {
+        "day": 19,
+        "topicsCovered": ["Agent Memory & State Management"],
+        "depthReached": "applied"
+      }
+    ],
+    "communicationNotes": "Clear, direct answers; good instincts on tradeoffs.",
+    "readinessSignal": "ready"
+  }
+}

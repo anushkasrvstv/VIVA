@@ -1,0 +1,52 @@
+{
+  "candidateId": "cand_0042",
+  "name": "Priya Nair",
+  "cohortStartDate": "2026-06-01",
+  "currentDay": 31,
+  "overallCompletionRate": 0.87,
+  "dailyProgress": [
+    { "day": 1,  "status": "completed", "attempts": 1, "missionScore": 92, "signal": "strong",  "notes": "Clean tokenization comparison; understood cost implications immediately." },
+    { "day": 2,  "status": "completed", "attempts": 2, "missionScore": 78, "signal": "neutral",  "notes": "First attempt too vague on few-shot examples; fixed on retry." },
+    { "day": 3,  "status": "completed", "attempts": 1, "missionScore": 95, "signal": "strong",  "notes": "Zero parse failures across all 20 test inputs, ahead of schedule." },
+    { "day": 4,  "status": "completed", "attempts": 3, "missionScore": 61, "signal": "weak",    "notes": "Struggled to distinguish model-graded evals from exact-match; eval suite had overlapping cases." },
+    { "day": 5,  "status": "completed", "attempts": 1, "missionScore": 88, "signal": "strong",  "notes": "Capstone shipped on time, clear tradeoff writeup." },
+    { "day": 6,  "status": "completed", "attempts": 1, "missionScore": 85, "signal": "strong",  "notes": "Good grasp of cosine similarity, clean PCA visualization." },
+    { "day": 7,  "status": "completed", "attempts": 2, "missionScore": 70, "signal": "neutral", "notes": "Benchmarked latency but explanation of HNSW vs IVF was surface-level." },
+    { "day": 8,  "status": "completed", "attempts": 2, "missionScore": 65, "signal": "weak",    "notes": "Chunking comparison done, but couldn't articulate why semantic chunking won." },
+    { "day": 9,  "status": "skipped",   "attempts": 0, "missionScore": null, "signal": "gap",   "notes": "Skipped due to time constraints during the module; no hybrid search exposure recorded." },
+    { "day": 10, "status": "completed", "attempts": 1, "missionScore": 90, "signal": "strong",  "notes": "Search service met latency budget on first submission." },
+    { "day": 11, "status": "completed", "attempts": 1, "missionScore": 89, "signal": "strong",  "notes": "Traced the full retrieve-then-generate pipeline clearly in writeup." },
+    { "day": 12, "status": "completed", "attempts": 2, "missionScore": 72, "signal": "neutral", "notes": "Reranker added but precision@5 improvement wasn't measured correctly on first pass." },
+    { "day": 13, "status": "completed", "attempts": 1, "missionScore": 80, "signal": "strong",  "notes": "Correctly identified faithfulness as the pipeline's worst-performing metric." },
+    { "day": 14, "status": "attempted", "attempts": 2, "missionScore": 55, "signal": "weak",    "notes": "Router built but doesn't handle conflicting source information; flagged as incomplete." },
+    { "day": 15, "status": "completed", "attempts": 1, "missionScore": 91, "signal": "strong",  "notes": "Capstone RAG assistant shipped with citations and a full eval report." },
+    { "day": 16, "status": "completed", "attempts": 1, "missionScore": 84, "signal": "strong",  "notes": "Clear understanding of ReAct loop demonstrated in code comments." },
+    { "day": 17, "status": "completed", "attempts": 2, "missionScore": 68, "signal": "neutral", "notes": "Tool schemas defined but misuse stress-test only covered 1 of 3 tools." },
+    { "day": 18, "status": "completed", "attempts": 1, "missionScore": 77, "signal": "neutral", "notes": "Supervisor/worker pattern implemented; merge logic was fragile under conflicting outputs." },
+    { "day": 19, "status": "skipped",   "attempts": 0, "missionScore": null, "signal": "gap",   "notes": "Skipped; no persisted state / resume-after-interruption exposure recorded." },
+    { "day": 20, "status": "completed", "attempts": 3, "missionScore": 58, "signal": "weak",    "notes": "Step-limit added but human-approval checkpoint was missing before destructive calls initially." },
+    { "day": 21, "status": "completed", "attempts": 1, "missionScore": 86, "signal": "strong",  "notes": "5-step research agent capstone shipped with working checkpoint." },
+    { "day": 22, "status": "completed", "attempts": 1, "missionScore": 90, "signal": "strong",  "notes": "MCP server + client stood up quickly, clean explanation of the protocol's purpose." },
+    { "day": 23, "status": "completed", "attempts": 2, "missionScore": 74, "signal": "neutral", "notes": "3 tools + 1 resource built; resource/tool distinction was a bit muddled in writeup." },
+    { "day": 24, "status": "completed", "attempts": 1, "missionScore": 82, "signal": "strong",  "notes": "Dynamic tool discovery across 2 MCP servers verified working." },
+    { "day": 25, "status": "completed", "attempts": 1, "missionScore": 88, "signal": "strong",  "notes": "Capstone assistant discovers tools at runtime as required." },
+    { "day": 26, "status": "completed", "attempts": 2, "missionScore": 71, "signal": "neutral", "notes": "Deployed successfully but cold-start latency wasn't addressed." },
+    { "day": 27, "status": "attempted", "attempts": 2, "missionScore": 50, "signal": "weak",    "notes": "Cost reduction attempt only hit 12% savings against a 30% target; caching strategy incomplete." },
+    { "day": 28, "status": "completed", "attempts": 1, "missionScore": 79, "signal": "neutral", "notes": "Capstone deployed with documented p95 latency; cost budget not fully met." },
+    { "day": 29, "status": "completed", "attempts": 1, "missionScore": 87, "signal": "strong",  "notes": "Full tracing + dashboard built, good instinct for alert thresholds." },
+    { "day": 30, "status": "completed", "attempts": 2, "missionScore": 66, "signal": "weak",    "notes": "Guardrails added but only defended against 6 of 10 adversarial prompts in red-team test." },
+    { "day": 31, "status": "completed", "attempts": 1, "missionScore": 83, "signal": "strong",  "notes": "Final capstone integrated most modules; presentation clearly defended architecture choices." }
+  ],
+  "skippedTopics": [
+    { "day": 9,  "title": "Metadata Filtering & Hybrid Search" },
+    { "day": 19, "title": "Agent Memory & State Management" }
+  ],
+  "learningSignalSummary": {
+    "strongTopics": [1, 3, 5, 6, 10, 11, 13, 15, 16, 21, 22, 24, 25, 29, 31],
+    "weakTopics": [4, 8, 20, 27, 30],
+    "gapTopics": [9, 19],
+    "mostRetriedDay": 20,
+    "highestScoringDay": 3,
+    "lowestScoringDay": 27
+  }
+}
